@@ -1,0 +1,3 @@
+#Eliminar el entorno virtual y archivos de prueba
+/.venv
+/.test
